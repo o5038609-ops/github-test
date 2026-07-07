@@ -1,2 +1,2 @@
-print("Salom, dasturchilar!")
+print("Salom, Oyatillo!")
 print("python")
